@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "Dakshit",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.site",
-    "port": 25565,
-    "version": "1.20.1",
+    "ip": "GumnamSmp-sDmQ.aternos.me",
+    "port": 11249,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
@@ -19,8 +19,8 @@
   },
   "utils": {
     "auto-auth": {
-      "enabled": true,
-      "password": "SoloPlayz"
+      "enabled": false,
+      "password": "MrDakshit"
     },
     "anti-afk": {
       "enabled": true,
